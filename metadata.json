@@ -1,0 +1,7 @@
+{
+  "name": "XiaoHe Assistant - Enterprise Smart Collaboration",
+  "description": "An AI-powered enterprise data management and collaboration tool featuring workflow approvals, data integration, and smart voice interactions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
